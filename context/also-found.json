@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "items": [
+    {
+      "kind": "table",
+      "name": "Article",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticleExtensions.cs",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "Article"
+        }
+      ]
+    },
+    {
+      "kind": "personal-data",
+      "name": "Username",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/Create.cs",
+          "line_start": 84,
+          "line_end": 84,
+          "token": "Username"
+        }
+      ]
+    },
+    {
+      "kind": "personal-data",
+      "name": "Email",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/Create.cs",
+          "line_start": 85,
+          "line_end": 85,
+          "token": "Email"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "Comment",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+          "line_start": 22,
+          "line_end": 22,
+          "token": "Comment"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "Person",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "Person"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "Tag",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+          "line_start": 24,
+          "line_end": 24,
+          "token": "Tag"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "ArticleTag",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+          "line_start": 25,
+          "line_end": 25,
+          "token": "ArticleTag"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "ArticleFavorite",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "ArticleFavorite"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "FollowedPeople",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "FollowedPeople"
+        }
+      ]
+    },
+    {
+      "kind": "personal-data",
+      "name": "Image",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/20261006170711_InitialSchema.cs",
+          "line_start": 24,
+          "line_end": 24,
+          "token": "Image"
+        }
+      ]
+    },
+    {
+      "kind": "personal-data",
+      "name": "Bio",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Person.cs",
+          "line_start": 17,
+          "line_end": 17,
+          "token": "Bio"
+        }
+      ]
+    },
+    {
+      "kind": "personal-data",
+      "name": "Hash",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Person.cs",
+          "line_start": 36,
+          "line_end": 36,
+          "token": "Hash"
+        }
+      ]
+    },
+    {
+      "kind": "personal-data",
+      "name": "Salt",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Person.cs",
+          "line_start": 39,
+          "line_end": 39,
+          "token": "Salt"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "Articles",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/20261006170711_InitialSchema.Designer.cs",
+          "line_start": 61,
+          "line_end": 61,
+          "token": "Articles"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "ArticleFavorites",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/20261006170711_InitialSchema.Designer.cs",
+          "line_start": 76,
+          "line_end": 76,
+          "token": "ArticleFavorites"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "ArticleTags",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/20261006170711_InitialSchema.Designer.cs",
+          "line_start": 91,
+          "line_end": 91,
+          "token": "ArticleTags"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "Comments",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/20261006170711_InitialSchema.Designer.cs",
+          "line_start": 124,
+          "line_end": 124,
+          "token": "Comments"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "Persons",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/20261006170711_InitialSchema.Designer.cs",
+          "line_start": 172,
+          "line_end": 172,
+          "token": "Persons"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "Tags",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/20261006170711_InitialSchema.Designer.cs",
+          "line_start": 182,
+          "line_end": 182,
+          "token": "Tags"
+        }
+      ]
+    },
+    {
+      "kind": "outside-system",
+      "name": "UseSqlServer",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/MigrationContextFactories.cs",
+          "line_start": 21,
+          "line_end": 21,
+          "token": "UseSqlServer"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "name": "db.Persons",
+      "reading": "checked",
+      "evidence": [
+        {
+          "file": "src/Conduit/ServicesExtensions.cs",
+          "line_start": 186,
+          "line_end": 186,
+          "token": "db.Persons"
+        }
+      ]
+    }
+  ]
+}

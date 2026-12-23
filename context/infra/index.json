@@ -1,0 +1,847 @@
+{
+  "schema_version": 1,
+  "layer": "infra",
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "confidence": "high",
+  "sources": [
+    ".github/workflows/dotnetcore.yml",
+    ".github/workflows/realworld-api-tests.yml",
+    ".github/workflows/spec-freshness.yml",
+    "Dockerfile",
+    "docker-compose.yml"
+  ],
+  "components": [
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/dotnetcore.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Build and Test",
+        "triggers": [
+          "push",
+          "pull_request"
+        ],
+        "jobs": [
+          "build"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/dotnetcore.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/realworld-api-tests.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "RealWorld API Tests",
+        "triggers": [
+          "push",
+          "pull_request",
+          "schedule",
+          "workflow_dispatch"
+        ],
+        "jobs": [
+          "hurl",
+          "bruno",
+          "hurl-upstream-canary"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "ci-pipeline",
+      "name": ".github/workflows/spec-freshness.yml",
+      "path": ".github/workflows",
+      "detail": {
+        "system": "github-actions",
+        "title": "Spec freshness",
+        "triggers": [
+          "schedule",
+          "workflow_dispatch"
+        ],
+        "jobs": [
+          "check"
+        ]
+      },
+      "evidence": [
+        {
+          "file": ".github/workflows/spec-freshness.yml",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "name"
+        }
+      ]
+    },
+    {
+      "kind": "compose-service",
+      "name": "docker-compose.yml#conduit",
+      "path": ".",
+      "detail": {
+        "image": "",
+        "build": ".",
+        "ports": [
+          "8080:8080"
+        ],
+        "depends_on": [],
+        "profiles": [],
+        "volumes": [
+          "conduit-data"
+        ]
+      },
+      "evidence": [
+        {
+          "file": "docker-compose.yml",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "conduit"
+        }
+      ]
+    },
+    {
+      "kind": "container-image",
+      "name": "Dockerfile",
+      "path": ".",
+      "detail": {
+        "base_image": "mcr.microsoft.com/dotnet/aspnet:10.0.14",
+        "stages": 2,
+        "ports": [
+          "8080"
+        ]
+      },
+      "evidence": [
+        {
+          "file": "Dockerfile",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "FROM"
+        }
+      ]
+    }
+  ],
+  "environments": [],
+  "runbook": [
+    {
+      "category": "install",
+      "command": "dotnet restore Conduit.slnx --locked-mode",
+      "where": "CI job `bruno` in .github/workflows/realworld-api-tests.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 44,
+          "line_end": 44,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "dotnet restore Conduit.slnx --locked-mode",
+      "where": "CI job `build` in .github/workflows/dotnetcore.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/dotnetcore.yml",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "dotnet restore Conduit.slnx --locked-mode",
+      "where": "CI job `hurl-upstream-canary` in .github/workflows/realworld-api-tests.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 65,
+          "line_end": 65,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "bash scripts/install-hurl.sh",
+      "where": "CI job `hurl-upstream-canary` in .github/workflows/realworld-api-tests.yml, step \"Install Hurl\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 67,
+          "line_end": 67,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "dotnet restore Conduit.slnx --locked-mode",
+      "where": "CI job `hurl` in .github/workflows/realworld-api-tests.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "bash scripts/install-hurl.sh",
+      "where": "CI job `hurl` in .github/workflows/realworld-api-tests.yml, step \"Install Hurl\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 29,
+          "line_end": 29,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "install",
+      "command": "dotnet restore Conduit.slnx --locked-mode",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 73,
+          "line_end": 73,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "dotnet run --project build/build.csproj",
+      "where": "AGENTS.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "make build",
+      "where": "Makefile target `build` in Makefile",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "build"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "docker build -f Dockerfile .",
+      "where": "container image Dockerfile",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "Dockerfile",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "FROM"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "dotnet run --project build/build.csproj",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 67,
+          "line_end": 67,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "category": "build",
+      "command": "make build",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 87,
+          "line_end": 87,
+          "token": "make"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "dotnet run --project build/build.csproj -- test",
+      "where": "AGENTS.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 25,
+          "line_end": 25,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "make test-hurl-with-managed-server",
+      "where": "AGENTS.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 46,
+          "line_end": 46,
+          "token": "make"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "make test-bruno-with-managed-server",
+      "where": "AGENTS.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 47,
+          "line_end": 47,
+          "token": "make"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "git submodule update --remote realworld",
+      "where": "CI job `hurl-upstream-canary` in .github/workflows/realworld-api-tests.yml, step \"Update spec to upstream HEAD\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 61,
+          "line_end": 61,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "make test-bruno-with-managed-server",
+      "where": "Makefile target `test-bruno-with-managed-server` in Makefile",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 41,
+          "line_end": 41,
+          "token": "test-bruno-with-managed-server"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "make test-bruno",
+      "where": "Makefile target `test-bruno` in Makefile",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 34,
+          "line_end": 34,
+          "token": "test-bruno"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "make test-hurl-with-managed-server",
+      "where": "Makefile target `test-hurl-with-managed-server` in Makefile",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "test-hurl-with-managed-server"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "make test-hurl",
+      "where": "Makefile target `test-hurl` in Makefile",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "test-hurl"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "dotnet run --project build/build.csproj -- test",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 55,
+          "line_end": 55,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "category": "test",
+      "command": "dotnet run --project build/build.csproj -- test",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 130,
+          "line_end": 130,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "category": "lint",
+      "command": "dotnet run --project build/build.csproj -- format",
+      "where": "AGENTS.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "category": "lint",
+      "command": "dotnet run --project build/build.csproj --no-restore -- --check-format",
+      "where": "CI job `build` in .github/workflows/dotnetcore.yml",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/dotnetcore.yml",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "lint",
+      "command": "dotnet run --project build/build.csproj -- format",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 61,
+          "line_end": 61,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "category": "lint",
+      "command": "dotnet run --project build/build.csproj --no-restore -- --check-format",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 74,
+          "line_end": 74,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "make test-bruno-with-managed-server",
+      "where": "CI job `bruno` in .github/workflows/realworld-api-tests.yml, step \"Run Bruno tests\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 47,
+          "line_end": 47,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "make test-hurl-with-managed-server",
+      "where": "CI job `hurl-upstream-canary` in .github/workflows/realworld-api-tests.yml, step \"Run Hurl tests\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 69,
+          "line_end": 69,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "make test-hurl-with-managed-server",
+      "where": "CI job `hurl` in .github/workflows/realworld-api-tests.yml, step \"Run Hurl tests\"",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "make run-local",
+      "where": "Makefile target `run-local` in Makefile",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "run-local"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "make run",
+      "where": "Makefile target `run` in Makefile",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "docker compose up",
+      "where": "compose file docker-compose.yml",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "docker-compose.yml",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "conduit"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "[\"dotnet\", \"Conduit.dll\"]",
+      "where": "container start command in Dockerfile",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "Dockerfile",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "ENTRYPOINT"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "make run-local",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "make"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "make run",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 88,
+          "line_end": 88,
+          "token": "make"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "make run-local",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 175,
+          "line_end": 175,
+          "token": "make"
+        }
+      ]
+    },
+    {
+      "category": "run",
+      "command": "make run-local",
+      "where": "readme.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 183,
+          "line_end": 183,
+          "token": "make"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "make submodule",
+      "where": "AGENTS.md code block",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "make"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "command": "make submodule",
+      "where": "Makefile target `submodule` in Makefile",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 24,
+          "line_end": 24,
+          "token": "submodule"
+        }
+      ]
+    }
+  ],
+  "get_started": [
+    {
+      "step": "Build (Makefile)",
+      "command": "make build",
+      "where": "Makefile target `build` in Makefile",
+      "derived": false,
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "build"
+        }
+      ]
+    },
+    {
+      "step": "Run (Makefile)",
+      "command": "make run",
+      "where": "Makefile target `run` in Makefile",
+      "derived": false,
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "run"
+        }
+      ]
+    },
+    {
+      "step": "Install",
+      "command": "dotnet restore Conduit.slnx --locked-mode",
+      "where": "readme.md code block",
+      "derived": false,
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 73,
+          "line_end": 73,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "step": "Build",
+      "command": "dotnet run --project build/build.csproj",
+      "where": "readme.md code block",
+      "derived": false,
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 67,
+          "line_end": 67,
+          "token": "dotnet"
+        }
+      ]
+    },
+    {
+      "step": "Run",
+      "command": "make run-local",
+      "where": "readme.md code block",
+      "derived": false,
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "make"
+        }
+      ]
+    },
+    {
+      "step": "Test",
+      "command": "dotnet run --project build/build.csproj -- test",
+      "where": "readme.md code block",
+      "derived": false,
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 55,
+          "line_end": 55,
+          "token": "dotnet"
+        }
+      ]
+    }
+  ],
+  "config_names": [
+    {
+      "name": "ConnectionStrings__Conduit",
+      "where": [
+        "Dockerfile (ENV)",
+        "docker-compose.yml service conduit"
+      ],
+      "evidence": [
+        {
+          "file": "Dockerfile",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "ConnectionStrings__Conduit"
+        },
+        {
+          "file": "docker-compose.yml",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "ConnectionStrings__Conduit"
+        }
+      ]
+    },
+    {
+      "name": "Database__Provider",
+      "where": [
+        "Dockerfile (ENV)",
+        "docker-compose.yml service conduit"
+      ],
+      "evidence": [
+        {
+          "file": "Dockerfile",
+          "line_start": 15,
+          "line_end": 15,
+          "token": "Database__Provider"
+        },
+        {
+          "file": "docker-compose.yml",
+          "line_start": 6,
+          "line_end": 6,
+          "token": "Database__Provider"
+        }
+      ]
+    },
+    {
+      "name": "Jwt__SigningKey",
+      "where": [
+        "docker-compose.yml service conduit"
+      ],
+      "evidence": [
+        {
+          "file": "docker-compose.yml",
+          "line_start": 5,
+          "line_end": 5,
+          "token": "Jwt__SigningKey"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "files_seen": 147,
+    "files_read": {
+      "Dockerfile": 1,
+      "Makefile": 1,
+      "README / CONTRIBUTING commands": 2,
+      "compose": 1,
+      "github-actions": 3
+    },
+    "components_by_kind": {
+      "ci-pipeline": 3,
+      "compose-service": 1,
+      "container-image": 1
+    },
+    "unknowns": []
+  }
+}

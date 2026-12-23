@@ -1,0 +1,1083 @@
+{
+  "schema_version": 1,
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "confidence": "medium",
+  "method": "each claim is compared with the pack's own inventory by name and path, a parameter on either side matching anything, a relative endpoint path by its tail; nothing is inferred and no model is called",
+  "notes": {
+    "files": 3,
+    "ai_files": 1,
+    "readme_files": 1,
+    "docs_files": 1,
+    "copies": 0,
+    "claims": 60,
+    "withheld_for_privacy": 0
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "kind": "ai",
+      "lines": 58,
+      "mentions": {
+        "endpoints": 0,
+        "tables": 0,
+        "personal_data": 0,
+        "outside_systems": 0,
+        "commands": 5
+      }
+    },
+    {
+      "path": "readme.md",
+      "kind": "readme",
+      "lines": 205,
+      "mentions": {
+        "endpoints": 0,
+        "tables": 0,
+        "personal_data": 0,
+        "outside_systems": 0,
+        "commands": 11
+      }
+    },
+    {
+      "path": "docs/database-migrations.md",
+      "kind": "docs",
+      "lines": 112,
+      "mentions": {
+        "endpoints": 0,
+        "tables": 2,
+        "personal_data": 1,
+        "outside_systems": 0,
+        "commands": 0
+      }
+    }
+  ],
+  "categories": [
+    {
+      "category": "endpoints",
+      "in_code": 19,
+      "mentioned": 0,
+      "not_in_notes": 19,
+      "mentioned_by": {
+        "ai": 0,
+        "readme": 0,
+        "docs": 0
+      },
+      "claims": 6,
+      "matched_claims": 0,
+      "unmatched_claims": 6
+    },
+    {
+      "category": "tables",
+      "in_code": 7,
+      "mentioned": 2,
+      "not_in_notes": 5,
+      "mentioned_by": {
+        "ai": 0,
+        "readme": 0,
+        "docs": 2
+      },
+      "claims": 2,
+      "matched_claims": 2,
+      "unmatched_claims": 0
+    },
+    {
+      "category": "personal_data",
+      "in_code": 1,
+      "mentioned": 1,
+      "not_in_notes": 0,
+      "mentioned_by": {
+        "ai": 0,
+        "readme": 0,
+        "docs": 1
+      },
+      "claims": 1,
+      "matched_claims": 1,
+      "unmatched_claims": 0
+    },
+    {
+      "category": "outside_systems",
+      "in_code": 0,
+      "mentioned": 0,
+      "not_in_notes": 0,
+      "mentioned_by": {
+        "ai": 0,
+        "readme": 0,
+        "docs": 0
+      },
+      "claims": 6,
+      "matched_claims": 6,
+      "unmatched_claims": 0
+    },
+    {
+      "category": "commands",
+      "in_code": 15,
+      "mentioned": 11,
+      "not_in_notes": 4,
+      "mentioned_by": {
+        "ai": 5,
+        "readme": 11,
+        "docs": 0
+      },
+      "claims": 31,
+      "matched_claims": 18,
+      "unmatched_claims": 13
+    }
+  ],
+  "mentioned": [
+    {
+      "category": "tables",
+      "value": "Articles",
+      "where": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 63,
+          "line_end": 63,
+          "token": "Articles"
+        }
+      ],
+      "notes": [
+        {
+          "file": "docs/database-migrations.md",
+          "line_start": 95,
+          "line_end": 95,
+          "token": "Articles"
+        }
+      ],
+      "by": [
+        "docs"
+      ]
+    },
+    {
+      "category": "tables",
+      "value": "Persons",
+      "where": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 184,
+          "line_end": 184,
+          "token": "Persons"
+        }
+      ],
+      "notes": [
+        {
+          "file": "docs/database-migrations.md",
+          "line_start": 93,
+          "line_end": 93,
+          "token": "Persons"
+        }
+      ],
+      "by": [
+        "docs"
+      ]
+    },
+    {
+      "category": "personal_data",
+      "value": "Persons",
+      "where": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 184,
+          "line_end": 184,
+          "token": "Persons"
+        }
+      ],
+      "detail": "3 personal-data columns: Email, Image, Username",
+      "notes": [
+        {
+          "file": "docs/database-migrations.md",
+          "line_start": 93,
+          "line_end": 93,
+          "token": "Persons"
+        }
+      ],
+      "by": [
+        "docs"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "make build",
+      "where": "Makefile target `build` in Makefile",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "build"
+        }
+      ],
+      "detail": "build",
+      "notes": [
+        {
+          "file": "readme.md",
+          "line_start": 114,
+          "line_end": 114,
+          "token": "make build"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "dotnet restore Conduit.slnx --locked-mode",
+      "where": "CI job `bruno` in .github/workflows/realworld-api-tests.yml",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 44,
+          "line_end": 44,
+          "token": "run"
+        }
+      ],
+      "detail": "install",
+      "notes": [
+        {
+          "file": "readme.md",
+          "line_start": 73,
+          "line_end": 73,
+          "token": "dotnet restore Conduit.slnx --locked-mode"
+        },
+        {
+          "file": "readme.md",
+          "line_start": 77,
+          "line_end": 77,
+          "token": "dotnet restore Conduit.slnx"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "make run",
+      "where": "Makefile target `run` in Makefile",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "run"
+        }
+      ],
+      "detail": "run",
+      "notes": [
+        {
+          "file": "readme.md",
+          "line_start": 115,
+          "line_end": 115,
+          "token": "make run"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "make run-local",
+      "where": "Makefile target `run-local` in Makefile",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "run-local"
+        }
+      ],
+      "detail": "run",
+      "notes": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 40,
+          "line_end": 40,
+          "token": "make run-local"
+        },
+        {
+          "file": "readme.md",
+          "line_start": 135,
+          "line_end": 135,
+          "token": "make run-local"
+        }
+      ],
+      "by": [
+        "ai",
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "dotnet run --project build/build.csproj --no-restore -- --check-format",
+      "where": "CI job `build` in .github/workflows/dotnetcore.yml",
+      "evidence": [
+        {
+          "file": ".github/workflows/dotnetcore.yml",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "run"
+        }
+      ],
+      "detail": "lint",
+      "notes": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 37,
+          "line_end": 37,
+          "token": "dotnet run --project build/build.csproj"
+        },
+        {
+          "file": "readme.md",
+          "line_start": 67,
+          "line_end": 67,
+          "token": "dotnet run --project build/build.csproj"
+        },
+        {
+          "file": "readme.md",
+          "line_start": 74,
+          "line_end": 74,
+          "token": "dotnet run --project build/build.csproj --no-restore -- --check-format"
+        }
+      ],
+      "by": [
+        "ai",
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "make submodule",
+      "where": "Makefile target `submodule` in Makefile",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 24,
+          "line_end": 24,
+          "token": "submodule"
+        }
+      ],
+      "detail": "other",
+      "notes": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "make submodule"
+        },
+        {
+          "file": "readme.md",
+          "line_start": 143,
+          "line_end": 143,
+          "token": "make submodule"
+        }
+      ],
+      "by": [
+        "ai",
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "docker compose up",
+      "where": "compose file docker-compose.yml",
+      "evidence": [
+        {
+          "file": "docker-compose.yml",
+          "line_start": 2,
+          "line_end": 2,
+          "token": "conduit"
+        }
+      ],
+      "detail": "run",
+      "notes": [
+        {
+          "file": "readme.md",
+          "line_start": 115,
+          "line_end": 115,
+          "token": "docker compose up"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "make test-bruno",
+      "where": "Makefile target `test-bruno` in Makefile",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 34,
+          "line_end": 34,
+          "token": "test-bruno"
+        }
+      ],
+      "detail": "test",
+      "notes": [
+        {
+          "file": "readme.md",
+          "line_start": 146,
+          "line_end": 146,
+          "token": "make test-bruno"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "make test-bruno-with-managed-server",
+      "where": "Makefile target `test-bruno-with-managed-server` in Makefile",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 41,
+          "line_end": 41,
+          "token": "test-bruno-with-managed-server"
+        }
+      ],
+      "detail": "test",
+      "notes": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 47,
+          "line_end": 47,
+          "token": "make test-bruno-with-managed-server"
+        },
+        {
+          "file": "readme.md",
+          "line_start": 145,
+          "line_end": 145,
+          "token": "make test-bruno-with-managed-server"
+        }
+      ],
+      "by": [
+        "ai",
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "make test-hurl",
+      "where": "Makefile target `test-hurl` in Makefile",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "test-hurl"
+        }
+      ],
+      "detail": "test",
+      "notes": [
+        {
+          "file": "readme.md",
+          "line_start": 146,
+          "line_end": 146,
+          "token": "make test-hurl"
+        }
+      ],
+      "by": [
+        "readme"
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "make test-hurl-with-managed-server",
+      "where": "Makefile target `test-hurl-with-managed-server` in Makefile",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line_start": 38,
+          "line_end": 38,
+          "token": "test-hurl-with-managed-server"
+        }
+      ],
+      "detail": "test",
+      "notes": [
+        {
+          "file": "AGENTS.md",
+          "line_start": 46,
+          "line_end": 46,
+          "token": "make test-hurl-with-managed-server"
+        },
+        {
+          "file": "readme.md",
+          "line_start": 144,
+          "line_end": 144,
+          "token": "make test-hurl-with-managed-server"
+        }
+      ],
+      "by": [
+        "ai",
+        "readme"
+      ]
+    }
+  ],
+  "not_in_notes": [
+    {
+      "category": "endpoints",
+      "value": "GET /articles",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 15,
+          "line_end": 15,
+          "token": "Get"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /articles",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "Create"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /articles/feed",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "GetFeed"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "DELETE /articles/{slug}",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 60,
+          "line_end": 60,
+          "token": "Delete"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /articles/{slug}",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 40,
+          "line_end": 40,
+          "token": "Get"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "PUT /articles/{slug}",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 52,
+          "line_end": 52,
+          "token": "Edit"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /articles/{slug}/comments",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "Get"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /articles/{slug}/comments",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "Create"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "DELETE /articles/{slug}/comments/{id}",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 32,
+          "line_end": 32,
+          "token": "Delete"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "DELETE /articles/{slug}/favorite",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Favorites/FavoritesController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "FavoriteDelete"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /articles/{slug}/favorite",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Favorites/FavoritesController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "FavoriteAdd"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /profiles/{username}",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Profiles/ProfilesController.cs",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "Get"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "DELETE /profiles/{username}/follow",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Followers/FollowersController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "Unfollow"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /profiles/{username}/follow",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Followers/FollowersController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "Follow"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /tags",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Tags/TagsController.cs",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "Get"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "GET /user",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UserController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "GetCurrent"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "PUT /user",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UserController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "UpdateUser"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /users",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UsersController.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "Create"
+        }
+      ]
+    },
+    {
+      "category": "endpoints",
+      "value": "POST /users/login",
+      "where": "Conduit",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UsersController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "Login"
+        }
+      ]
+    },
+    {
+      "category": "tables",
+      "value": "ArticleFavorites",
+      "where": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 78,
+          "line_end": 78,
+          "token": "ArticleFavorites"
+        }
+      ]
+    },
+    {
+      "category": "tables",
+      "value": "ArticleTags",
+      "where": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 93,
+          "line_end": 93,
+          "token": "ArticleTags"
+        }
+      ]
+    },
+    {
+      "category": "tables",
+      "value": "Comments",
+      "where": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 126,
+          "line_end": 126,
+          "token": "Comments"
+        }
+      ]
+    },
+    {
+      "category": "tables",
+      "value": "FollowedPeople",
+      "where": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 141,
+          "line_end": 141,
+          "token": "FollowedPeople"
+        }
+      ]
+    },
+    {
+      "category": "tables",
+      "value": "Tags",
+      "where": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 194,
+          "line_end": 194,
+          "token": "Tags"
+        }
+      ]
+    },
+    {
+      "category": "commands",
+      "value": "docker build -f Dockerfile .",
+      "where": "container image Dockerfile",
+      "evidence": [
+        {
+          "file": "Dockerfile",
+          "line_start": 10,
+          "line_end": 10,
+          "token": "FROM"
+        }
+      ],
+      "detail": "build"
+    },
+    {
+      "category": "commands",
+      "value": "bash scripts/install-hurl.sh",
+      "where": "CI job `hurl-upstream-canary` in .github/workflows/realworld-api-tests.yml, step \"Install Hurl\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 67,
+          "line_end": 67,
+          "token": "run"
+        }
+      ],
+      "detail": "install"
+    },
+    {
+      "category": "commands",
+      "value": "[\"dotnet\", \"Conduit.dll\"]",
+      "where": "container start command in Dockerfile",
+      "evidence": [
+        {
+          "file": "Dockerfile",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "ENTRYPOINT"
+        }
+      ],
+      "detail": "run"
+    },
+    {
+      "category": "commands",
+      "value": "git submodule update --remote realworld",
+      "where": "CI job `hurl-upstream-canary` in .github/workflows/realworld-api-tests.yml, step \"Update spec to upstream HEAD\"",
+      "evidence": [
+        {
+          "file": ".github/workflows/realworld-api-tests.yml",
+          "line_start": 61,
+          "line_end": 61,
+          "token": "run"
+        }
+      ],
+      "detail": "test"
+    }
+  ],
+  "stale": [],
+  "unmatched": [
+    {
+      "category": "endpoints",
+      "kind": "path",
+      "value": "/swagger",
+      "evidence": {
+        "file": "AGENTS.md",
+        "line_start": 40,
+        "line_end": 40,
+        "token": "/swagger"
+      },
+      "file_kind": "ai"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "make run-local LOCAL_DB=/path/to/conduit.db",
+      "evidence": {
+        "file": "readme.md",
+        "line_start": 45,
+        "line_end": 45,
+        "token": "make run-local LOCAL_DB=/path/to/conduit.db"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "endpoints",
+      "kind": "endpoint",
+      "value": "/api",
+      "evidence": {
+        "file": "readme.md",
+        "line_start": 48,
+        "line_end": 48,
+        "token": "http://localhost:5050/api"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "endpoints",
+      "kind": "endpoint",
+      "value": "/swagger",
+      "evidence": {
+        "file": "readme.md",
+        "line_start": 48,
+        "line_end": 48,
+        "token": "http://localhost:5050/swagger"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "docker compose build",
+      "evidence": {
+        "file": "readme.md",
+        "line_start": 114,
+        "line_end": 114,
+        "token": "docker compose build"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "endpoints",
+      "kind": "path",
+      "value": "/swagger",
+      "evidence": {
+        "file": "readme.md",
+        "line_start": 117,
+        "line_end": 117,
+        "token": "/swagger"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "endpoints",
+      "kind": "path",
+      "value": "/data",
+      "evidence": {
+        "file": "readme.md",
+        "line_start": 119,
+        "line_end": 119,
+        "token": "/data"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "make test-hurl-with-managed-server API_URL=http://localhost:5098",
+      "evidence": {
+        "file": "readme.md",
+        "line_start": 153,
+        "line_end": 153,
+        "token": "make test-hurl-with-managed-server API_URL=http://localhost:5098"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "endpoints",
+      "kind": "path",
+      "value": "/data/realworld.db",
+      "evidence": {
+        "file": "readme.md",
+        "line_start": 167,
+        "line_end": 167,
+        "token": "/data/realworld.db"
+      },
+      "file_kind": "readme"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "dotnet tool restore",
+      "evidence": {
+        "file": "docs/database-migrations.md",
+        "line_start": 27,
+        "line_end": 27,
+        "token": "dotnet tool restore"
+      },
+      "file_kind": "docs"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "dotnet ef migrations script --context SqliteConduitContext --project src/Conduit --output /path/to/sqlite.sql",
+      "evidence": {
+        "file": "docs/database-migrations.md",
+        "line_start": 28,
+        "line_end": 28,
+        "token": "dotnet ef migrations script --context SqliteConduitContext --project src/Conduit"
+      },
+      "file_kind": "docs"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "dotnet ef migrations script --idempotent --context SqlServerConduitContext --project src/Conduit --output /path/to/sqlserver.sql",
+      "evidence": {
+        "file": "docs/database-migrations.md",
+        "line_start": 29,
+        "line_end": 29,
+        "token": "dotnet ef migrations script --idempotent --context SqlServerConduitContext --pro"
+      },
+      "file_kind": "docs"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "dotnet ef database update",
+      "evidence": {
+        "file": "docs/database-migrations.md",
+        "line_start": 35,
+        "line_end": 35,
+        "token": "dotnet ef database update"
+      },
+      "file_kind": "docs"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "dotnet ef migrations add ChangeName --context SqliteConduitContext --project src/Conduit --output-dir Infrastructure/Migrations/Sqlite",
+      "evidence": {
+        "file": "docs/database-migrations.md",
+        "line_start": 103,
+        "line_end": 103,
+        "token": "dotnet ef migrations add ChangeName --context SqliteConduitContext --project src"
+      },
+      "file_kind": "docs"
+    },
+    {
+      "category": "commands",
+      "kind": "command",
+      "value": "dotnet ef migrations add ChangeName --context SqlServerConduitContext --project src/Conduit --output-dir Infrastructure/Migrations/SqlServer",
+      "evidence": {
+        "file": "docs/database-migrations.md",
+        "line_start": 104,
+        "line_end": 104,
+        "token": "dotnet ef migrations add ChangeName --context SqlServerConduitContext --project "
+      },
+      "file_kind": "docs"
+    }
+  ],
+  "summary": {
+    "stale": 0,
+    "unmatched": 15,
+    "mentioned": 14,
+    "not_in_notes": 28
+  }
+}

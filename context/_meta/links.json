@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "links": [
+    {
+      "from": {
+        "kind": "unit",
+        "name": "Conduit",
+        "path": "src/Conduit"
+      },
+      "to": {
+        "kind": "store",
+        "name": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+        "path": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs"
+      },
+      "relation": "uses-store",
+      "confidence": "high",
+      "via": "schema in its folder",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "SqlServerConduitContext"
+        }
+      ]
+    }
+  ]
+}

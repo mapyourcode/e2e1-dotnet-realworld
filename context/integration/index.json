@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "layer": "integration",
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "confidence": "low",
+  "sources": [],
+  "units": [
+    {
+      "name": "build",
+      "path": "build",
+      "aliases": []
+    },
+    {
+      "name": "Conduit",
+      "path": "src/Conduit",
+      "aliases": []
+    }
+  ],
+  "uses": [],
+  "calls": [],
+  "events": [],
+  "outside_addresses": [],
+  "coverage": {
+    "files_seen": 147,
+    "files_read": {
+      "http call sites": 0,
+      "manifests": 2,
+      "outside-system signals": 0,
+      "source files": 82
+    },
+    "notes": [],
+    "unknowns": []
+  }
+}

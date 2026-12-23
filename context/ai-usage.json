@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "summary": {
+    "verdict": "not-checked",
+    "files_read": 0,
+    "not_read": {
+      "C#": 106
+    },
+    "calls": 0,
+    "outside_app_calls": 0,
+    "providers": [],
+    "prompt_sites": 0,
+    "guardrails": 0,
+    "guardrail_kinds": {},
+    "endpoints_reaching_calls": 0,
+    "calls_not_reached": 0,
+    "personal_data_traced": 0,
+    "to_confirm": 0
+  },
+  "line": "AI model calls were not checked: the repository has no Python or JS/TS file, the only languages read for them.",
+  "providers": [],
+  "calls": [],
+  "prompt_sites": [],
+  "guardrails": [],
+  "personal_data": [],
+  "to_confirm": []
+}
