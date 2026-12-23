@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "confidence": "medium",
+  "layers": [
+    {
+      "layer": "business",
+      "status": "built",
+      "confidence": "medium",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "business/glossary.md",
+        "business/index.json",
+        "business/rules.md"
+      ]
+    },
+    {
+      "layer": "experience",
+      "status": "built",
+      "confidence": "low",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "experience/components.md",
+        "experience/index.json",
+        "experience/screens.md"
+      ]
+    },
+    {
+      "layer": "services",
+      "status": "built",
+      "confidence": "high",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "services/index.json",
+        "services/index.md"
+      ]
+    },
+    {
+      "layer": "data",
+      "status": "built",
+      "confidence": "medium",
+      "unknowns": 2,
+      "error": "",
+      "files": [
+        "data/index.json",
+        "data/pii.md",
+        "data/schema.md"
+      ]
+    },
+    {
+      "layer": "integration",
+      "status": "built",
+      "confidence": "low",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "integration/dependency-map.md",
+        "integration/index.json",
+        "integration/interfaces.md"
+      ]
+    },
+    {
+      "layer": "infra",
+      "status": "built",
+      "confidence": "high",
+      "unknowns": 0,
+      "error": "",
+      "files": [
+        "infra/environments.md",
+        "infra/index.json",
+        "infra/runbook.md"
+      ]
+    }
+  ],
+  "summary": {
+    "units": 2,
+    "services": 1,
+    "endpoints": 19,
+    "endpoints_by_protocol": {
+      "http": 19
+    },
+    "languages": {
+      "C#": 2
+    },
+    "code_languages": [
+      "C#"
+    ],
+    "data_stores": 1,
+    "tables": 7,
+    "files_and_folders": 0,
+    "personal_data_fields": 3,
+    "personal_data_by_category": {
+      "contact": 1,
+      "identifier": 2
+    },
+    "credential_fields": 2,
+    "deploy_components": {
+      "ci-pipeline": 3,
+      "compose-service": 1,
+      "container-image": 1
+    },
+    "environments": 0,
+    "runbook_commands": 39,
+    "calls": 0,
+    "outside_systems": [],
+    "connectors_offered": 0,
+    "outside_addresses": 0,
+    "data_volumes": [
+      "conduit-data"
+    ],
+    "stores_outside": [],
+    "volume_db_files": [],
+    "bundled_caches": [],
+    "cache_streams": false,
+    "redis_role": "",
+    "backup_volumes": [],
+    "db_folders": [],
+    "local_folders": [],
+    "file_backends": [],
+    "storage_default": [],
+    "event_channels": 0,
+    "screens": 0,
+    "unread_templates": 0,
+    "screens_by_unit": {},
+    "business_rules": 16,
+    "glossary_terms": 7,
+    "unknowns": 2,
+    "deliberately_not_read": 0
+  },
+  "components": [
+    {
+      "id": "unit:build:build",
+      "kind": "package",
+      "name": "build",
+      "path": "build",
+      "language": "C#",
+      "frameworks": [],
+      "endpoints": 0,
+      "evidence": [
+        {
+          "file": "build/build.csproj",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "Sdk=\"Microsoft.NET.Sdk\""
+        }
+      ]
+    },
+    {
+      "id": "unit:Conduit:src/Conduit",
+      "kind": "service",
+      "name": "Conduit",
+      "path": "src/Conduit",
+      "language": "C#",
+      "frameworks": [
+        "aspnetcore"
+      ],
+      "endpoints": 19,
+      "evidence": [
+        {
+          "file": "src/Conduit/Conduit.csproj",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "Sdk=\"Microsoft.NET.Sdk.Web\""
+        }
+      ]
+    }
+  ],
+  "data_stores": [
+    {
+      "id": "store:SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "name": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "kind": "ef-core",
+      "dialect": "sqlserver / sqlite",
+      "path": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+      "tables": 7,
+      "personal_data_fields": 3,
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "SqlServerConduitContext"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "unit:Conduit:src/Conduit",
+      "to": "store:SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "relation": "schema-defined-in",
+      "detail": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs is inside Conduit (src/Conduit)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Conduit.csproj",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "Sdk=\"Microsoft.NET.Sdk.Web\""
+        },
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "SqlServerConduitContext"
+        }
+      ]
+    }
+  ],
+  "environments": [],
+  "calls": [],
+  "screens": [],
+  "unknowns": [
+    {
+      "layer": "data",
+      "kind": "ef-provider-snapshot",
+      "detail": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs: a second snapshot of the SqliteConduitContext model for sqlite (the same tables and entity types); read as the same database, not as a second one",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "SqliteConduitContext"
+        }
+      ]
+    },
+    {
+      "layer": "data",
+      "kind": "unread-ef-core-no-snapshot",
+      "detail": "EF Core contexts found in 1 file; this version does not read them yet",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "class ConduitContext(DbContextOptions options) : DbContext"
+        }
+      ]
+    }
+  ],
+  "about": [
+    {
+      "text": "ASP.NET Core codebase containing real world examples (CRUD, auth, advanced patterns, etc.) that adheres to the RealWorld spec and API.",
+      "kind": "readme",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "readme"
+        }
+      ]
+    }
+  ],
+  "endpoint_areas": [
+    {
+      "service": "Conduit",
+      "area": "articles",
+      "count": 11
+    },
+    {
+      "service": "Conduit",
+      "area": "profiles",
+      "count": 3
+    },
+    {
+      "service": "Conduit",
+      "area": "user",
+      "count": 2
+    },
+    {
+      "service": "Conduit",
+      "area": "users",
+      "count": 2
+    },
+    {
+      "service": "Conduit",
+      "area": "tags",
+      "count": 1
+    }
+  ]
+}

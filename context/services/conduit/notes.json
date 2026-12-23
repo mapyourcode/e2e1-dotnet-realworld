@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "unit": "Conduit",
+  "path": "src/Conduit",
+  "language": "C#",
+  "frameworks": [
+    "aspnetcore"
+  ],
+  "kind": "service",
+  "evidence": [
+    {
+      "file": "src/Conduit/Conduit.csproj",
+      "line_start": 1,
+      "line_end": 1,
+      "token": "Sdk=\"Microsoft.NET.Sdk.Web\""
+    }
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/articles",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 15,
+          "line_end": 15,
+          "token": "Get"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/articles",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "Create"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/articles/feed",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "GetFeed"
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/articles/{slug}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 60,
+          "line_end": 60,
+          "token": "Delete"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/articles/{slug}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 40,
+          "line_end": 40,
+          "token": "Get"
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/articles/{slug}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 52,
+          "line_end": 52,
+          "token": "Edit"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/articles/{slug}/comments",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "Get"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/articles/{slug}/comments",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "Create"
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/articles/{slug}/comments/{id}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 32,
+          "line_end": 32,
+          "token": "Delete"
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/articles/{slug}/favorite",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Favorites/FavoritesController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "FavoriteDelete"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/articles/{slug}/favorite",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Favorites/FavoritesController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "FavoriteAdd"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/profiles/{username}",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Profiles/ProfilesController.cs",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "Get"
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/profiles/{username}/follow",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Followers/FollowersController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "Unfollow"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/profiles/{username}/follow",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Followers/FollowersController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "Follow"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/tags",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Tags/TagsController.cs",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "Get"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/user",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UserController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "GetCurrent"
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/user",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UserController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "UpdateUser"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/users",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UsersController.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "Create"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/users/login",
+      "protocol": "http",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UsersController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "Login"
+        }
+      ]
+    }
+  ],
+  "screens": [],
+  "calls_out": [],
+  "called_by": [],
+  "systems": [
+    {
+      "system": "SQL Server",
+      "category": "database (the app's own)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "SqlServerConduitContext"
+        }
+      ]
+    },
+    {
+      "system": "SQLite",
+      "category": "database (the app's own)",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "SqlServerConduitContext"
+        }
+      ]
+    }
+  ],
+  "events": [],
+  "depends_on": [],
+  "uses_data": [
+    {
+      "store": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "via": "schema in its folder",
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "SqlServerConduitContext"
+        }
+      ]
+    }
+  ],
+  "data_stores": [
+    {
+      "store": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "dialect": "sqlserver / sqlite",
+      "tables": 7,
+      "personal_data_fields": 3,
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "SqlServerConduitContext"
+        }
+      ]
+    }
+  ],
+  "deploy": [],
+  "commands": [],
+  "commands_total": 0,
+  "get_started": [],
+  "ci_settings": [],
+  "settings": [],
+  "rules": [
+    {
+      "kind": "field",
+      "subject": "Title",
+      "rule": "required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Create.cs",
+          "line_start": 32,
+          "line_end": 32,
+          "token": "Title"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Description",
+      "rule": "required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Create.cs",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "Description"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Body",
+      "rule": "required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Create.cs",
+          "line_start": 34,
+          "line_end": 34,
+          "token": "Body"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Article",
+      "rule": "required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Create.cs",
+          "line_start": 43,
+          "line_end": 43,
+          "token": "Article"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Slug",
+      "rule": "required; required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Delete.cs",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "Slug"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Slug",
+      "rule": "required; required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/Delete.cs",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "Slug"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Slug",
+      "rule": "required; required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Favorites/Add.cs",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "Slug"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Slug",
+      "rule": "required; required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Favorites/Delete.cs",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "Slug"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Username",
+      "rule": "required; required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Followers/Add.cs",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "Username"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Username",
+      "rule": "required; required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Followers/Delete.cs",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "Username"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "User",
+      "rule": "required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/Create.cs",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "User"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "User",
+      "rule": "required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/Edit.cs",
+          "line_start": 101,
+          "line_end": 101,
+          "token": "User"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "User",
+      "rule": "required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/Login.cs",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "User"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Slug",
+      "rule": "required; required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Details.cs",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "Slug"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "subject": "Username",
+      "rule": "required",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Profiles/Details.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "Username"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Article",
+      "description": "",
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Article.cs",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "Article"
+        }
+      ]
+    },
+    {
+      "term": "ArticleFavorite",
+      "description": "",
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/ArticleFavorite.cs",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "ArticleFavorite"
+        }
+      ]
+    },
+    {
+      "term": "ArticleTag",
+      "description": "",
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/ArticleTag.cs",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "ArticleTag"
+        }
+      ]
+    },
+    {
+      "term": "Comment",
+      "description": "",
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Comment.cs",
+          "line_start": 6,
+          "line_end": 6,
+          "token": "Comment"
+        }
+      ]
+    },
+    {
+      "term": "FollowedPeople",
+      "description": "",
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/FollowedPeople.cs",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "FollowedPeople"
+        }
+      ]
+    },
+    {
+      "term": "Person",
+      "description": "",
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Person.cs",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "Person"
+        }
+      ]
+    },
+    {
+      "term": "Tag",
+      "description": "",
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Tag.cs",
+          "line_start": 5,
+          "line_end": 5,
+          "token": "Tag"
+        }
+      ]
+    }
+  ],
+  "test_frameworks": [
+    {
+      "tool": "xUnit",
+      "evidence": [
+        {
+          "file": "tests/Conduit.IntegrationTests/Conduit.IntegrationTests.csproj",
+          "line_start": 6,
+          "line_end": 6,
+          "token": "xunit"
+        }
+      ]
+    }
+  ],
+  "test_folders": [
+    "tests/Conduit.IntegrationTests"
+  ],
+  "conventions": [
+    {
+      "tool": "editor settings (indentation, line endings)",
+      "file": ".editorconfig",
+      "evidence": [
+        {
+          "file": ".editorconfig",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "#"
+        }
+      ]
+    },
+    {
+      "tool": ".NET build settings for every project below",
+      "file": "Directory.Build.props",
+      "evidence": [
+        {
+          "file": "Directory.Build.props",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "<Project>"
+        }
+      ]
+    }
+  ],
+  "not_determined": [
+    {
+      "layer": "data",
+      "detail": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs: a second snapshot of the SqliteConduitContext model for sqlite (the same tables and entity types); read as the same database, not as a second one",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "SqliteConduitContext"
+        }
+      ]
+    },
+    {
+      "layer": "data",
+      "detail": "EF Core contexts found in 1 file; this version does not read them yet",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "class ConduitContext(DbContextOptions options) : DbContext"
+        }
+      ]
+    }
+  ],
+  "slug": "conduit"
+}

@@ -1,0 +1,1005 @@
+{
+  "schema_version": 1,
+  "layer": "data",
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "confidence": "medium",
+  "sources": [
+    "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs"
+  ],
+  "stores": [
+    {
+      "name": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "kind": "ef-core",
+      "dialect": "sqlserver / sqlite",
+      "path": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "SqlServerConduitContext"
+        }
+      ],
+      "notes": [
+        "also described for sqlite by src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs (the same tables and entity types): 7 tables defined in both"
+      ],
+      "tables": [
+        {
+          "schema": "",
+          "name": "ArticleFavorites",
+          "model": "Conduit.Domain.ArticleFavorite",
+          "evidence": [
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+              "line_start": 78,
+              "line_end": 78,
+              "token": "ArticleFavorites"
+            },
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+              "line_start": 70,
+              "line_end": 70,
+              "token": "ArticleFavorites"
+            }
+          ],
+          "columns": [
+            {
+              "name": "ArticleId",
+              "type": "int",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 68,
+                  "line_end": 68,
+                  "token": "ArticleId"
+                }
+              ]
+            },
+            {
+              "name": "PersonId",
+              "type": "int",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 71,
+                  "line_end": 71,
+                  "token": "PersonId"
+                }
+              ]
+            }
+          ],
+          "foreign_keys": [
+            {
+              "columns": [
+                "ArticleId"
+              ],
+              "references": {
+                "schema": "",
+                "table": "Articles",
+                "columns": [
+                  "ArticleId"
+                ]
+              },
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 208,
+                  "line_end": 208,
+                  "token": "HasOne"
+                }
+              ]
+            },
+            {
+              "columns": [
+                "PersonId"
+              ],
+              "references": {
+                "schema": "",
+                "table": "Persons",
+                "columns": [
+                  "PersonId"
+                ]
+              },
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 214,
+                  "line_end": 214,
+                  "token": "HasOne"
+                }
+              ]
+            }
+          ],
+          "related": [
+            {
+              "kind": "declares",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Domain/ArticleFavorite.cs",
+                  "line_start": 3,
+                  "line_end": 3,
+                  "token": "ArticleFavorite"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "schema": "",
+          "name": "Articles",
+          "model": "Conduit.Domain.Article",
+          "evidence": [
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+              "line_start": 63,
+              "line_end": 63,
+              "token": "Articles"
+            },
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+              "line_start": 55,
+              "line_end": 55,
+              "token": "Articles"
+            }
+          ],
+          "columns": [
+            {
+              "name": "ArticleId",
+              "type": "int",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 27,
+                  "line_end": 27,
+                  "token": "ArticleId"
+                }
+              ]
+            },
+            {
+              "name": "AuthorPersonId",
+              "type": "int",
+              "primary_key": false,
+              "nullable": true,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 33,
+                  "line_end": 33,
+                  "token": "AuthorPersonId"
+                }
+              ]
+            },
+            {
+              "name": "Body",
+              "type": "nvarchar(max)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 36,
+                  "line_end": 36,
+                  "token": "Body"
+                }
+              ]
+            },
+            {
+              "name": "CreatedAt",
+              "type": "datetime2",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 39,
+                  "line_end": 39,
+                  "token": "CreatedAt"
+                }
+              ]
+            },
+            {
+              "name": "Description",
+              "type": "nvarchar(max)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 42,
+                  "line_end": 42,
+                  "token": "Description"
+                }
+              ]
+            },
+            {
+              "name": "Slug",
+              "type": "nvarchar(450)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 45,
+                  "line_end": 45,
+                  "token": "Slug"
+                }
+              ]
+            },
+            {
+              "name": "Title",
+              "type": "nvarchar(max)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 49,
+                  "line_end": 49,
+                  "token": "Title"
+                }
+              ]
+            },
+            {
+              "name": "UpdatedAt",
+              "type": "datetime2",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 52,
+                  "line_end": 52,
+                  "token": "UpdatedAt"
+                }
+              ]
+            }
+          ],
+          "foreign_keys": [
+            {
+              "columns": [
+                "AuthorPersonId"
+              ],
+              "references": {
+                "schema": "",
+                "table": "Persons",
+                "columns": [
+                  "PersonId"
+                ]
+              },
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 199,
+                  "line_end": 199,
+                  "token": "HasOne"
+                }
+              ]
+            }
+          ],
+          "related": [
+            {
+              "kind": "declares",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Domain/Article.cs",
+                  "line_start": 9,
+                  "line_end": 9,
+                  "token": "Article"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "schema": "",
+          "name": "ArticleTags",
+          "model": "Conduit.Domain.ArticleTag",
+          "evidence": [
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+              "line_start": 93,
+              "line_end": 93,
+              "token": "ArticleTags"
+            },
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+              "line_start": 85,
+              "line_end": 85,
+              "token": "ArticleTags"
+            }
+          ],
+          "columns": [
+            {
+              "name": "ArticleId",
+              "type": "int",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 83,
+                  "line_end": 83,
+                  "token": "ArticleId"
+                }
+              ]
+            },
+            {
+              "name": "TagId",
+              "type": "nvarchar(450)",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 86,
+                  "line_end": 86,
+                  "token": "TagId"
+                }
+              ]
+            }
+          ],
+          "foreign_keys": [
+            {
+              "columns": [
+                "ArticleId"
+              ],
+              "references": {
+                "schema": "",
+                "table": "Articles",
+                "columns": [
+                  "ArticleId"
+                ]
+              },
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 227,
+                  "line_end": 227,
+                  "token": "HasOne"
+                }
+              ]
+            },
+            {
+              "columns": [
+                "TagId"
+              ],
+              "references": {
+                "schema": "",
+                "table": "Tags",
+                "columns": [
+                  "TagId"
+                ]
+              },
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 233,
+                  "line_end": 233,
+                  "token": "HasOne"
+                }
+              ]
+            }
+          ],
+          "related": [
+            {
+              "kind": "declares",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Domain/ArticleTag.cs",
+                  "line_start": 3,
+                  "line_end": 3,
+                  "token": "ArticleTag"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "schema": "",
+          "name": "Comments",
+          "model": "Conduit.Domain.Comment",
+          "evidence": [
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+              "line_start": 126,
+              "line_end": 126,
+              "token": "Comments"
+            },
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+              "line_start": 116,
+              "line_end": 116,
+              "token": "Comments"
+            }
+          ],
+          "columns": [
+            {
+              "name": "CommentId",
+              "type": "int",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 98,
+                  "line_end": 98,
+                  "token": "CommentId"
+                }
+              ]
+            },
+            {
+              "name": "ArticleId",
+              "type": "int",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 105,
+                  "line_end": 105,
+                  "token": "ArticleId"
+                }
+              ]
+            },
+            {
+              "name": "AuthorId",
+              "type": "int",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 108,
+                  "line_end": 108,
+                  "token": "AuthorId"
+                }
+              ]
+            },
+            {
+              "name": "Body",
+              "type": "nvarchar(max)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 111,
+                  "line_end": 111,
+                  "token": "Body"
+                }
+              ]
+            },
+            {
+              "name": "CreatedAt",
+              "type": "datetime2",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 114,
+                  "line_end": 114,
+                  "token": "CreatedAt"
+                }
+              ]
+            },
+            {
+              "name": "UpdatedAt",
+              "type": "datetime2",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 117,
+                  "line_end": 117,
+                  "token": "UpdatedAt"
+                }
+              ]
+            }
+          ],
+          "foreign_keys": [
+            {
+              "columns": [
+                "ArticleId"
+              ],
+              "references": {
+                "schema": "",
+                "table": "Articles",
+                "columns": [
+                  "ArticleId"
+                ]
+              },
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 246,
+                  "line_end": 246,
+                  "token": "HasOne"
+                }
+              ]
+            },
+            {
+              "columns": [
+                "AuthorId"
+              ],
+              "references": {
+                "schema": "",
+                "table": "Persons",
+                "columns": [
+                  "PersonId"
+                ]
+              },
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 252,
+                  "line_end": 252,
+                  "token": "HasOne"
+                }
+              ]
+            }
+          ],
+          "related": [
+            {
+              "kind": "declares",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Domain/Comment.cs",
+                  "line_start": 6,
+                  "line_end": 6,
+                  "token": "Comment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "schema": "",
+          "name": "FollowedPeople",
+          "model": "Conduit.Domain.FollowedPeople",
+          "evidence": [
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+              "line_start": 141,
+              "line_end": 141,
+              "token": "FollowedPeople"
+            },
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+              "line_start": 131,
+              "line_end": 131,
+              "token": "FollowedPeople"
+            }
+          ],
+          "columns": [
+            {
+              "name": "ObserverId",
+              "type": "int",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 131,
+                  "line_end": 131,
+                  "token": "ObserverId"
+                }
+              ]
+            },
+            {
+              "name": "TargetId",
+              "type": "int",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 134,
+                  "line_end": 134,
+                  "token": "TargetId"
+                }
+              ]
+            }
+          ],
+          "foreign_keys": [
+            {
+              "columns": [
+                "ObserverId"
+              ],
+              "references": {
+                "schema": "",
+                "table": "Persons",
+                "columns": [
+                  "PersonId"
+                ]
+              },
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 265,
+                  "line_end": 265,
+                  "token": "HasOne"
+                }
+              ]
+            },
+            {
+              "columns": [
+                "TargetId"
+              ],
+              "references": {
+                "schema": "",
+                "table": "Persons",
+                "columns": [
+                  "PersonId"
+                ]
+              },
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 271,
+                  "line_end": 271,
+                  "token": "HasOne"
+                }
+              ]
+            }
+          ],
+          "related": [
+            {
+              "kind": "declares",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Domain/FollowedPeople.cs",
+                  "line_start": 3,
+                  "line_end": 3,
+                  "token": "FollowedPeople"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "schema": "",
+          "name": "Persons",
+          "model": "Conduit.Domain.Person",
+          "evidence": [
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+              "line_start": 184,
+              "line_end": 184,
+              "token": "Persons"
+            },
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+              "line_start": 170,
+              "line_end": 170,
+              "token": "Persons"
+            }
+          ],
+          "columns": [
+            {
+              "name": "PersonId",
+              "type": "int",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 146,
+                  "line_end": 146,
+                  "token": "PersonId"
+                }
+              ]
+            },
+            {
+              "name": "Bio",
+              "type": "nvarchar(max)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 152,
+                  "line_end": 152,
+                  "token": "Bio"
+                }
+              ]
+            },
+            {
+              "name": "Email",
+              "type": "nvarchar(320)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 155,
+                  "line_end": 155,
+                  "token": "Email"
+                }
+              ]
+            },
+            {
+              "name": "Hash",
+              "type": "varbinary(max)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 159,
+                  "line_end": 159,
+                  "token": "Hash"
+                }
+              ]
+            },
+            {
+              "name": "Image",
+              "type": "nvarchar(max)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 163,
+                  "line_end": 163,
+                  "token": "Image"
+                }
+              ]
+            },
+            {
+              "name": "Salt",
+              "type": "varbinary(max)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 166,
+                  "line_end": 166,
+                  "token": "Salt"
+                }
+              ]
+            },
+            {
+              "name": "Username",
+              "type": "nvarchar(256)",
+              "primary_key": false,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 170,
+                  "line_end": 170,
+                  "token": "Username"
+                }
+              ]
+            }
+          ],
+          "foreign_keys": [],
+          "related": [
+            {
+              "kind": "declares",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Domain/Person.cs",
+                  "line_start": 7,
+                  "line_end": 7,
+                  "token": "Person"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "schema": "",
+          "name": "Tags",
+          "model": "Conduit.Domain.Tag",
+          "evidence": [
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+              "line_start": 194,
+              "line_end": 194,
+              "token": "Tags"
+            },
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+              "line_start": 180,
+              "line_end": 180,
+              "token": "Tags"
+            }
+          ],
+          "columns": [
+            {
+              "name": "TagId",
+              "type": "nvarchar(450)",
+              "primary_key": true,
+              "nullable": null,
+              "source_name": "",
+              "evidence": [
+                {
+                  "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+                  "line_start": 189,
+                  "line_end": 189,
+                  "token": "TagId"
+                }
+              ]
+            }
+          ],
+          "foreign_keys": []
+        }
+      ]
+    }
+  ],
+  "pii": [
+    {
+      "store": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "schema": "",
+      "table": "Persons",
+      "column": "Email",
+      "category": "contact",
+      "rule": "contact.email",
+      "reason": "email address",
+      "matched": "email",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 155,
+          "line_end": 155,
+          "token": "Email"
+        }
+      ]
+    },
+    {
+      "store": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "schema": "",
+      "table": "Persons",
+      "column": "Image",
+      "category": "identifier",
+      "rule": "person.photo",
+      "reason": "the person's profile picture",
+      "matched": "image",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 163,
+          "line_end": 163,
+          "token": "Image"
+        }
+      ]
+    },
+    {
+      "store": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "schema": "",
+      "table": "Persons",
+      "column": "Username",
+      "category": "identifier",
+      "rule": "person.username",
+      "reason": "login or user name",
+      "matched": "username",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 170,
+          "line_end": 170,
+          "token": "Username"
+        }
+      ]
+    }
+  ],
+  "credentials": [
+    {
+      "store": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "schema": "",
+      "table": "Persons",
+      "column": "Hash",
+      "category": "credential",
+      "rule": "credential.hash",
+      "reason": "hashed secret (key, code or password), kept with its salt",
+      "matched": "hash",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 159,
+          "line_end": 159,
+          "token": "Hash"
+        }
+      ]
+    },
+    {
+      "store": "SqlServerConduitContext (src/Conduit/Infrastructure/Migrations)",
+      "schema": "",
+      "table": "Persons",
+      "column": "Salt",
+      "category": "credential",
+      "rule": "credential.salt",
+      "reason": "the salt of a password hash",
+      "matched": "salt",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 166,
+          "line_end": 166,
+          "token": "Salt"
+        }
+      ]
+    }
+  ],
+  "secrets_in_code": [],
+  "coverage": {
+    "files_seen": 147,
+    "files_read": {
+      "ef-core snapshot": 2
+    },
+    "stores": 1,
+    "tables": 7,
+    "columns": 28,
+    "foreign_keys": 9,
+    "unknowns": [
+      {
+        "kind": "ef-provider-snapshot",
+        "detail": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs: a second snapshot of the SqliteConduitContext model for sqlite (the same tables and entity types); read as the same database, not as a second one",
+        "evidence": [
+          {
+            "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+            "line_start": 12,
+            "line_end": 12,
+            "token": "SqliteConduitContext"
+          }
+        ]
+      },
+      {
+        "kind": "unread-ef-core-no-snapshot",
+        "detail": "EF Core contexts found in 1 file; this version does not read them yet",
+        "evidence": [
+          {
+            "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+            "line_start": 16,
+            "line_end": 16,
+            "token": "class ConduitContext(DbContextOptions options) : DbContext"
+          }
+        ]
+      }
+    ]
+  }
+}

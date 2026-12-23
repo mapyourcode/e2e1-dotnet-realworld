@@ -1,0 +1,503 @@
+{
+  "schema_version": 1,
+  "layer": "business",
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "confidence": "medium",
+  "sources": [
+    "src/Conduit/Features/Articles/Create.cs",
+    "src/Conduit/Features/Articles/Delete.cs",
+    "src/Conduit/Features/Articles/Details.cs",
+    "src/Conduit/Features/Comments/Delete.cs",
+    "src/Conduit/Features/Favorites/Add.cs",
+    "src/Conduit/Features/Favorites/Delete.cs",
+    "src/Conduit/Features/Followers/Add.cs",
+    "src/Conduit/Features/Followers/Delete.cs",
+    "src/Conduit/Features/Profiles/Details.cs",
+    "src/Conduit/Features/Users/Create.cs",
+    "src/Conduit/Features/Users/Details.cs",
+    "src/Conduit/Features/Users/Edit.cs",
+    "src/Conduit/Features/Users/Login.cs"
+  ],
+  "rules": [
+    {
+      "kind": "field",
+      "owner": "ArticleData",
+      "subject": "Title",
+      "rule": "required",
+      "source": "fluentvalidation",
+      "message": "Constants.BLANK",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Create.cs",
+          "line_start": 32,
+          "line_end": 32,
+          "token": "Title"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "ArticleData",
+      "subject": "Description",
+      "rule": "required",
+      "source": "fluentvalidation",
+      "message": "Constants.BLANK",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Create.cs",
+          "line_start": 33,
+          "line_end": 33,
+          "token": "Description"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "ArticleData",
+      "subject": "Body",
+      "rule": "required",
+      "source": "fluentvalidation",
+      "message": "Constants.BLANK",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Create.cs",
+          "line_start": 34,
+          "line_end": 34,
+          "token": "Body"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Command",
+      "subject": "Article",
+      "rule": "required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Create.cs",
+          "line_start": 43,
+          "line_end": 43,
+          "token": "Article"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Command",
+      "subject": "Slug",
+      "rule": "required; required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Delete.cs",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "Slug"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Command",
+      "subject": "Slug",
+      "rule": "required; required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/Delete.cs",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "Slug"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Command",
+      "subject": "Slug",
+      "rule": "required; required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Favorites/Add.cs",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "Slug"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Command",
+      "subject": "Slug",
+      "rule": "required; required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Favorites/Delete.cs",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "Slug"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Command",
+      "subject": "Username",
+      "rule": "required; required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Followers/Add.cs",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "Username"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Command",
+      "subject": "Username",
+      "rule": "required; required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Followers/Delete.cs",
+          "line_start": 19,
+          "line_end": 19,
+          "token": "Username"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Command",
+      "subject": "User",
+      "rule": "required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/Create.cs",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "User"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Command",
+      "subject": "User",
+      "rule": "required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/Edit.cs",
+          "line_start": 101,
+          "line_end": 101,
+          "token": "User"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Command",
+      "subject": "User",
+      "rule": "required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/Login.cs",
+          "line_start": 31,
+          "line_end": 31,
+          "token": "User"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Query",
+      "subject": "Slug",
+      "rule": "required; required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/Details.cs",
+          "line_start": 18,
+          "line_end": 18,
+          "token": "Slug"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Query",
+      "subject": "Username",
+      "rule": "required",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Profiles/Details.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "Username"
+        }
+      ]
+    },
+    {
+      "kind": "field",
+      "owner": "Query",
+      "subject": "PersonId",
+      "rule": "above 0",
+      "source": "fluentvalidation",
+      "message": "",
+      "status": "to confirm",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/Details.cs",
+          "line_start": 20,
+          "line_end": 20,
+          "token": "PersonId"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Article",
+      "kinds": [
+        "entity",
+        "table"
+      ],
+      "description": "",
+      "values": [],
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Article.cs",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "Article"
+        },
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 63,
+          "line_end": 63,
+          "token": "Articles"
+        }
+      ]
+    },
+    {
+      "term": "ArticleFavorite",
+      "kinds": [
+        "entity",
+        "table"
+      ],
+      "description": "",
+      "values": [],
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/ArticleFavorite.cs",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "ArticleFavorite"
+        },
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 78,
+          "line_end": 78,
+          "token": "ArticleFavorites"
+        }
+      ]
+    },
+    {
+      "term": "ArticleTag",
+      "kinds": [
+        "entity",
+        "table"
+      ],
+      "description": "",
+      "values": [],
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/ArticleTag.cs",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "ArticleTag"
+        },
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 93,
+          "line_end": 93,
+          "token": "ArticleTags"
+        }
+      ]
+    },
+    {
+      "term": "Comment",
+      "kinds": [
+        "entity",
+        "table"
+      ],
+      "description": "",
+      "values": [],
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Comment.cs",
+          "line_start": 6,
+          "line_end": 6,
+          "token": "Comment"
+        },
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 126,
+          "line_end": 126,
+          "token": "Comments"
+        }
+      ]
+    },
+    {
+      "term": "FollowedPeople",
+      "kinds": [
+        "entity",
+        "table"
+      ],
+      "description": "",
+      "values": [],
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/FollowedPeople.cs",
+          "line_start": 3,
+          "line_end": 3,
+          "token": "FollowedPeople"
+        },
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 141,
+          "line_end": 141,
+          "token": "FollowedPeople"
+        }
+      ]
+    },
+    {
+      "term": "Person",
+      "kinds": [
+        "entity",
+        "table"
+      ],
+      "description": "",
+      "values": [],
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Person.cs",
+          "line_start": 7,
+          "line_end": 7,
+          "token": "Person"
+        },
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 184,
+          "line_end": 184,
+          "token": "Persons"
+        }
+      ]
+    },
+    {
+      "term": "Tag",
+      "kinds": [
+        "entity",
+        "table"
+      ],
+      "description": "",
+      "values": [],
+      "evidence": [
+        {
+          "file": "src/Conduit/Domain/Tag.cs",
+          "line_start": 5,
+          "line_end": 5,
+          "token": "Tag"
+        },
+        {
+          "file": "src/Conduit/Infrastructure/Migrations/SqlServer/SqlServerConduitContextModelSnapshot.cs",
+          "line_start": 194,
+          "line_end": 194,
+          "token": "Tags"
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "path": "docs/database-migrations.md",
+      "title": "Database migrations",
+      "kind": "document",
+      "status": "",
+      "evidence": [
+        {
+          "file": "docs/database-migrations.md",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "#"
+        }
+      ]
+    },
+    {
+      "path": "readme.md",
+      "title": "![RealWorld Example App](logo.png)",
+      "kind": "document",
+      "status": "",
+      "evidence": [
+        {
+          "file": "readme.md",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "#"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "files_seen": 147,
+    "files_with_rules": {
+      "csharp": 13
+    },
+    "rules_by_kind": {
+      "field": 16
+    },
+    "rules_by_source": {
+      "fluentvalidation": 16
+    },
+    "unknowns": []
+  }
+}

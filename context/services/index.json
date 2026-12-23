@@ -1,0 +1,551 @@
+{
+  "schema_version": 1,
+  "layer": "services",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "confidence": "high",
+  "sources": [
+    "build/build.csproj",
+    "src/Conduit/Conduit.csproj",
+    "src/Conduit/Features/Articles/ArticlesController.cs",
+    "src/Conduit/Features/Comments/CommentsController.cs",
+    "src/Conduit/Features/Favorites/FavoritesController.cs",
+    "src/Conduit/Features/Followers/FollowersController.cs",
+    "src/Conduit/Features/Profiles/ProfilesController.cs",
+    "src/Conduit/Features/Tags/TagsController.cs",
+    "src/Conduit/Features/Users/UserController.cs",
+    "src/Conduit/Features/Users/UsersController.cs"
+  ],
+  "services": [
+    {
+      "name": "build",
+      "aliases": [],
+      "path": "build",
+      "kind": "package",
+      "ecosystem": "dotnet",
+      "language": "C#",
+      "frameworks": [],
+      "endpoint_count": 0,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "build/build.csproj",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "Sdk=\"Microsoft.NET.Sdk\""
+        }
+      ]
+    },
+    {
+      "name": "Conduit",
+      "aliases": [],
+      "path": "src/Conduit",
+      "kind": "service",
+      "ecosystem": "dotnet",
+      "language": "C#",
+      "frameworks": [
+        "aspnetcore"
+      ],
+      "endpoint_count": 19,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Conduit.csproj",
+          "line_start": 1,
+          "line_end": 1,
+          "token": "Sdk=\"Microsoft.NET.Sdk.Web\""
+        }
+      ]
+    }
+  ],
+  "endpoints": [
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/articles",
+      "raw": "",
+      "framework": "aspnetcore-mvc",
+      "handler": "ArticlesController.Get",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 15,
+          "line_end": 15,
+          "token": "Get"
+        },
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/articles",
+      "raw": "",
+      "framework": "aspnetcore-mvc",
+      "handler": "ArticlesController.Create",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 45,
+          "line_end": 45,
+          "token": "Create"
+        },
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/articles/feed",
+      "raw": "feed",
+      "framework": "aspnetcore-mvc",
+      "handler": "ArticlesController.GetFeed",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 26,
+          "line_end": 26,
+          "token": "GetFeed"
+        },
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "DELETE",
+      "path": "/articles/{slug}",
+      "raw": "{slug}",
+      "framework": "aspnetcore-mvc",
+      "handler": "ArticlesController.Delete",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 60,
+          "line_end": 60,
+          "token": "Delete"
+        },
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/articles/{slug}",
+      "raw": "{slug}",
+      "framework": "aspnetcore-mvc",
+      "handler": "ArticlesController.Get",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 40,
+          "line_end": 40,
+          "token": "Get"
+        },
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "PUT",
+      "path": "/articles/{slug}",
+      "raw": "{slug}",
+      "framework": "aspnetcore-mvc",
+      "handler": "ArticlesController.Edit",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 52,
+          "line_end": 52,
+          "token": "Edit"
+        },
+        {
+          "file": "src/Conduit/Features/Articles/ArticlesController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/articles/{slug}/comments",
+      "raw": "{slug}/comments",
+      "framework": "aspnetcore-mvc",
+      "handler": "CommentsController.Get",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 27,
+          "line_end": 27,
+          "token": "Get"
+        },
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/articles/{slug}/comments",
+      "raw": "{slug}/comments",
+      "framework": "aspnetcore-mvc",
+      "handler": "CommentsController.Create",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "Create"
+        },
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "DELETE",
+      "path": "/articles/{slug}/comments/{id}",
+      "raw": "{slug}/comments/{id}",
+      "framework": "aspnetcore-mvc",
+      "handler": "CommentsController.Delete",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 32,
+          "line_end": 32,
+          "token": "Delete"
+        },
+        {
+          "file": "src/Conduit/Features/Comments/CommentsController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "DELETE",
+      "path": "/articles/{slug}/favorite",
+      "raw": "{slug}/favorite",
+      "framework": "aspnetcore-mvc",
+      "handler": "FavoritesController.FavoriteDelete",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Favorites/FavoritesController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "FavoriteDelete"
+        },
+        {
+          "file": "src/Conduit/Features/Favorites/FavoritesController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/articles/{slug}/favorite",
+      "raw": "{slug}/favorite",
+      "framework": "aspnetcore-mvc",
+      "handler": "FavoritesController.FavoriteAdd",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Favorites/FavoritesController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "FavoriteAdd"
+        },
+        {
+          "file": "src/Conduit/Features/Favorites/FavoritesController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "articles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/profiles/{username}",
+      "raw": "{username}",
+      "framework": "aspnetcore-mvc",
+      "handler": "ProfilesController.Get",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Profiles/ProfilesController.cs",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "Get"
+        },
+        {
+          "file": "src/Conduit/Features/Profiles/ProfilesController.cs",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "profiles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "DELETE",
+      "path": "/profiles/{username}/follow",
+      "raw": "{username}/follow",
+      "framework": "aspnetcore-mvc",
+      "handler": "FollowersController.Unfollow",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Followers/FollowersController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "Unfollow"
+        },
+        {
+          "file": "src/Conduit/Features/Followers/FollowersController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "profiles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/profiles/{username}/follow",
+      "raw": "{username}/follow",
+      "framework": "aspnetcore-mvc",
+      "handler": "FollowersController.Follow",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Followers/FollowersController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "Follow"
+        },
+        {
+          "file": "src/Conduit/Features/Followers/FollowersController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "profiles"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/tags",
+      "raw": "",
+      "framework": "aspnetcore-mvc",
+      "handler": "TagsController.Get",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Tags/TagsController.cs",
+          "line_start": 12,
+          "line_end": 12,
+          "token": "Get"
+        },
+        {
+          "file": "src/Conduit/Features/Tags/TagsController.cs",
+          "line_start": 8,
+          "line_end": 8,
+          "token": "tags"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "GET",
+      "path": "/user",
+      "raw": "",
+      "framework": "aspnetcore-mvc",
+      "handler": "UserController.GetCurrent",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UserController.cs",
+          "line_start": 16,
+          "line_end": 16,
+          "token": "GetCurrent"
+        },
+        {
+          "file": "src/Conduit/Features/Users/UserController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "user"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "PUT",
+      "path": "/user",
+      "raw": "",
+      "framework": "aspnetcore-mvc",
+      "handler": "UserController.UpdateUser",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UserController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "UpdateUser"
+        },
+        {
+          "file": "src/Conduit/Features/Users/UserController.cs",
+          "line_start": 11,
+          "line_end": 11,
+          "token": "user"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/users",
+      "raw": "",
+      "framework": "aspnetcore-mvc",
+      "handler": "UsersController.Create",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UsersController.cs",
+          "line_start": 13,
+          "line_end": 13,
+          "token": "Create"
+        },
+        {
+          "file": "src/Conduit/Features/Users/UsersController.cs",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "users"
+        }
+      ]
+    },
+    {
+      "service": "Conduit",
+      "protocol": "http",
+      "method": "POST",
+      "path": "/users/login",
+      "raw": "login",
+      "framework": "aspnetcore-mvc",
+      "handler": "UsersController.Login",
+      "mount_resolved": true,
+      "confidence": "high",
+      "evidence": [
+        {
+          "file": "src/Conduit/Features/Users/UsersController.cs",
+          "line_start": 23,
+          "line_end": 23,
+          "token": "Login"
+        },
+        {
+          "file": "src/Conduit/Features/Users/UsersController.cs",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "users"
+        }
+      ]
+    }
+  ],
+  "server_actions": [],
+  "public_api": [],
+  "coverage": {
+    "files_seen": 147,
+    "files_parsed": {
+      "csharp": 82
+    },
+    "files_with_syntax_errors": [],
+    "files_skipped": {
+      "tests": 24
+    },
+    "unknowns": []
+  }
+}

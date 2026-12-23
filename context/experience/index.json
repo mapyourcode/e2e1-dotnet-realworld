@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "layer": "experience",
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "confidence": "low",
+  "sources": [],
+  "units": [
+    {
+      "name": "build",
+      "path": "build",
+      "aliases": []
+    },
+    {
+      "name": "Conduit",
+      "path": "src/Conduit",
+      "aliases": []
+    }
+  ],
+  "screens": [],
+  "components": [],
+  "api_calls": [],
+  "api_bases": [],
+  "coverage": {
+    "files_seen": 147,
+    "files_read": {},
+    "screens_by_kind": {},
+    "notes": [],
+    "unknowns": []
+  }
+}

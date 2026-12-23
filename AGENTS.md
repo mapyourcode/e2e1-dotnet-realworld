@@ -56,3 +56,18 @@ make test-bruno-with-managed-server
 - SQLite and SQL Server have separate derived context types and migration snapshots. Add migrations for both providers when changing the shared model. See `docs/database-migrations.md` for existing-database baselining.
 - Add or update integration tests for behavior changes, especially changes to the RealWorld API contract.
 - Do not commit generated build output, local SQLite databases, secrets, or changes inside the `realworld` submodule unless required.
+
+<!-- mapyourcode:begin -->
+<!-- Kept current by MapYourCode from the map in context/. Edits inside this block are replaced at the next refresh; the rest of this file is yours and is never changed. -->
+## System map (kept current by MapYourCode)
+
+Read on 2026-12-23. Each line points to the map file that cites every item to the file and line it was read from.
+
+- 19 endpoints in 1 service: `context/services/index.md`
+- 7 tables in 1 data store: `context/data/schema.md`
+- 3 columns look like personal data and 2 columns hold credentials: `context/data/pii.md`
+- No outside system found: `context/integration/interfaces.md`
+- Not determined: 2 places: `context/_meta/coverage.json`
+
+AI tools: start from `context/AGENTS.md`, which says which file answers which question.
+<!-- mapyourcode:end -->

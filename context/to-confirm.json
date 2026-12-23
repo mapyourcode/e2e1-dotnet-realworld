@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "repo": "e2e1-dotnet-realworld",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "engine_version": "0.1.0",
+  "source": "independent-review",
+  "items": [
+    {
+      "kind": "data-stores",
+      "about": "SYSTEM.md:95",
+      "choice": "confirm-store",
+      "note": "Confirm that the data store named on this line is the one your deployment uses.",
+      "evidence": [
+        {
+          "file": "docker-compose.yml",
+          "line_start": 9,
+          "line_end": 9,
+          "token": "conduit-data"
+        }
+      ],
+      "about_file": "SYSTEM.md"
+    }
+  ],
+  "summary": {
+    "items": 1,
+    "by_kind": {
+      "data-stores": 1
+    }
+  }
+}

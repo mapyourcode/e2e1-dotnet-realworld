@@ -1,0 +1,192 @@
+{
+  "engine_version": "0.1.0",
+  "generated_at": "2026-12-23T15:50:56Z",
+  "layers": [
+    {
+      "confidence": "medium",
+      "counts": {
+        "files_seen": 147,
+        "files_with_rules": {
+          "csharp": 13
+        },
+        "rules_by_kind": {
+          "field": 16
+        },
+        "rules_by_source": {
+          "fluentvalidation": 16
+        }
+      },
+      "error": "",
+      "files": [
+        "business/glossary.md",
+        "business/index.json",
+        "business/rules.md"
+      ],
+      "layer": "business",
+      "status": "built",
+      "unknowns": []
+    },
+    {
+      "confidence": "low",
+      "counts": {
+        "files_read": {},
+        "files_seen": 147,
+        "screens_by_kind": {}
+      },
+      "error": "",
+      "files": [
+        "experience/components.md",
+        "experience/index.json",
+        "experience/screens.md"
+      ],
+      "layer": "experience",
+      "status": "built",
+      "unknowns": []
+    },
+    {
+      "confidence": "high",
+      "counts": {
+        "files_parsed": {
+          "csharp": 82
+        },
+        "files_seen": 147,
+        "files_skipped": {
+          "tests": 24
+        }
+      },
+      "error": "",
+      "files": [
+        "services/index.json",
+        "services/index.md"
+      ],
+      "layer": "services",
+      "status": "built",
+      "unknowns": []
+    },
+    {
+      "confidence": "medium",
+      "counts": {
+        "columns": 28,
+        "files_read": {
+          "ef-core snapshot": 2
+        },
+        "files_seen": 147,
+        "foreign_keys": 9,
+        "stores": 1,
+        "tables": 7
+      },
+      "error": "",
+      "files": [
+        "data/index.json",
+        "data/pii.md",
+        "data/schema.md"
+      ],
+      "layer": "data",
+      "status": "built",
+      "unknowns": [
+        {
+          "answer": {
+            "evidence": [
+              {
+                "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+                "line_end": 12,
+                "line_start": 12,
+                "token": "SqliteConduitContext"
+              }
+            ],
+            "names": [
+              "SqliteConduitContext"
+            ],
+            "type": "literal-reading"
+          },
+          "detail": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs: a second snapshot of the SqliteConduitContext model for sqlite (the same tables and entity types); read as the same database, not as a second one",
+          "evidence": [
+            {
+              "file": "src/Conduit/Infrastructure/Migrations/Sqlite/SqliteConduitContextModelSnapshot.cs",
+              "line_end": 12,
+              "line_start": 12,
+              "token": "SqliteConduitContext"
+            }
+          ],
+          "kind": "ef-provider-snapshot"
+        },
+        {
+          "answer": {
+            "evidence": [
+              {
+                "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+                "line_end": 16,
+                "line_start": 16,
+                "token": "DbContextOptions"
+              }
+            ],
+            "names": [
+              "DbContextOptions"
+            ],
+            "type": "literal-reading"
+          },
+          "detail": "EF Core contexts found in 1 file; this version does not read them yet",
+          "evidence": [
+            {
+              "file": "src/Conduit/Infrastructure/ConduitContext.cs",
+              "line_end": 16,
+              "line_start": 16,
+              "token": "class ConduitContext(DbContextOptions options) : DbContext"
+            }
+          ],
+          "kind": "unread-ef-core-no-snapshot"
+        }
+      ]
+    },
+    {
+      "confidence": "low",
+      "counts": {
+        "files_read": {
+          "http call sites": 0,
+          "manifests": 2,
+          "outside-system signals": 0,
+          "source files": 82
+        },
+        "files_seen": 147
+      },
+      "error": "",
+      "files": [
+        "integration/dependency-map.md",
+        "integration/index.json",
+        "integration/interfaces.md"
+      ],
+      "layer": "integration",
+      "status": "built",
+      "unknowns": []
+    },
+    {
+      "confidence": "high",
+      "counts": {
+        "components_by_kind": {
+          "ci-pipeline": 3,
+          "compose-service": 1,
+          "container-image": 1
+        },
+        "files_read": {
+          "Dockerfile": 1,
+          "Makefile": 1,
+          "README / CONTRIBUTING commands": 2,
+          "compose": 1,
+          "github-actions": 3
+        },
+        "files_seen": 147
+      },
+      "error": "",
+      "files": [
+        "infra/environments.md",
+        "infra/index.json",
+        "infra/runbook.md"
+      ],
+      "layer": "infra",
+      "status": "built",
+      "unknowns": []
+    }
+  ],
+  "repo": "e2e1-dotnet-realworld",
+  "schema_version": 1
+}
